@@ -15,6 +15,7 @@ let hopper = new WindowPackageHandler(controller, 1, 5, player, "minecraft:hoppe
 let villager = new WindowPackageHandler(controller, 1, 0, player, "minecraft:villager", "Traiding");
 ```
 
-Use `<window>.update();`to open the window on player view.
+Use `<window>.update();`to open the window on player view or change a slot on opened window.
+Use `<window>.addSlot(new Slot(<item_id>, [<count>]));` to set a slot to item
 
 Please Note: Use `JSON.stringify('<name>')` or `'"<name>"'`  for name strings with spaces to prevent a malformed JSON error!
