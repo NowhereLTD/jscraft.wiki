@@ -1,4 +1,4 @@
-Example Protection 4 Book
+Example Protection 4 Book:
 ```js
 {
   type: 'compound',
@@ -19,3 +19,6 @@ Example Protection 4 Book
   }
 }
 ```
+
+
+Show https://minecraft.gamepedia.com/Player.dat_format#Item_structure for all tags.
