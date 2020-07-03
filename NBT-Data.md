@@ -21,4 +21,34 @@ Example Protection 4 Book:
 ```
 
 
+Display Meta for Items:
+```js
+{
+  type: "compound",
+  name: "",
+  value: {
+    display: {
+      type: "compound",
+      value: {
+        Name: {
+          type: "string",
+          value: "Item Name"
+        },
+        Lore: {
+          type: "list",
+          value: {
+            type: 'string',
+            value: [
+              "Line 1",
+              "Line 2"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+
 Show https://minecraft.gamepedia.com/Player.dat_format#Item_structure for all tags.
