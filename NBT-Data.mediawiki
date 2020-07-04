@@ -52,3 +52,7 @@ Display Meta for Items:
 
 
 Show https://minecraft.gamepedia.com/Player.dat_format#Item_structure for all tags.
+
+Data Structure for different Versions:
+1.8.9 → ?
+
